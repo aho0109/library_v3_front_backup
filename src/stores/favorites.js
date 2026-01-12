@@ -77,6 +77,7 @@ export const useFavoritesStore = defineStore('favorites', () => {
     }
   }
 
+  // TODO:確認是否 API 已棄用
   async function removeFavorite(bookId) {
     try {
       await favoritesAPI.removeFavorite(bookId)
@@ -98,6 +99,7 @@ export const useFavoritesStore = defineStore('favorites', () => {
     fetchFavorites,
     fetchFavoriteBookIds,
     toggleFavorite,
+    // TODO:確認是否 API 已棄用
     removeFavorite
   }
 })

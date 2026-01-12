@@ -32,6 +32,7 @@ export default {
   /**
    * 新增收藏
    */
+  // TODO:確認是否 API 已棄用
   addFavorite(bookId) {
     return api.post(`/favorites/${bookId}`)
   },
@@ -39,6 +40,7 @@ export default {
   /**
    * 取消收藏
    */
+  // TODO:確認是否 API 已棄用
   removeFavorite(bookId) {
     return api.delete(`/favorites/${bookId}`)
   }
